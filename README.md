@@ -17,13 +17,6 @@ This end-to-end credit risk model estimates the **Expected Loss (EL)** on a loan
 Expected Loss (EL) = PD × LGD × EAD
 ```
 
-| Component | Full Form | What it means |
-|-----------|-----------|---------------|
-| **PD** | Probability of Default | Likelihood a borrower will default |
-| **LGD** | Loss Given Default | % of exposure the bank cannot recover |
-| **EAD** | Exposure at Default | Outstanding amount at time of default |
-| **EL** | Expected Loss | Estimated financial loss per customer |
-
 ---
 
 ## Pipeline Architecture
