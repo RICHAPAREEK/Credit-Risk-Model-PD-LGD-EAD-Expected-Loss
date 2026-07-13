@@ -1,0 +1,16 @@
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       work.feature_data
+Number of Obs Read   89
+Sample Size          89
+Sampling Weight      1.0000
+                                                 Train/Test Split Check                                                 
+
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+Selected    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  26     29.21           26        29.21
+1                  63     70.79           89       100.00

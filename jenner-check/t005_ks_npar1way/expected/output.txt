@@ -1,0 +1,100 @@
+---------------------------  --------
+Number of Observations Read        89
+Number of Observations Used        89
+
+              Response Profile              
+  Probability modeled is default_flag='1'   
+
+Ordered Value  default_flag  Total Frequency
+-------------  ------------  ---------------
+            1  0                          65
+            2  1                          24
+
+             Class Level Information             
+
+Class              Levels  Values                
+---------------  --------  ----------------------
+employment_type         2  Salaried Self-employed
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: default_flag
+
+Criterion     Value
+---------  --------
+AIC          76.143
+-2 Log L     62.143
+SC           93.564
+
+              Analysis of Maximum Likelihood Estimates               
+
+Parameter       Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  --------  --------------  ---------------  ----------
+Intercept         3.1415          2.8053           1.2540      0.2628
+age              -0.0259          0.0293           0.7808      0.3769
+income            0.0000          0.0000           1.0852      0.2975
+loan_amount       0.0000          0.0000           0.8025      0.3703
+credit_score     -0.0135          0.0039          11.8822      0.0006
+past_defaults     0.6778          0.2226           9.2741      0.0023
+debt_to_income    6.7637          2.8237           5.7378      0.0166
+
+                        Odds Ratio Estimates                        
+
+Effect          Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------  --------------  -----------------  -----------------
+age                      0.974              0.920              1.032
+income                   1.000              1.000              1.000
+loan_amount              1.000              1.000              1.000
+credit_score             0.987              0.979              0.994
+past_defaults            1.970              1.273              3.047
+debt_to_income         865.831              3.419         219246.448
+
+                                The NPAR1WAY Procedure                                
+            Wilcoxon Scores (Rank Sums) for Variable Predicted Probability            
+
+default_flag         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+------------  --------  -------------  -----------------  ----------------  ----------
+1                   24      1702.0000          1080.0000          108.1700     70.9200
+0                   65      2303.0000          2925.0000          108.1700     35.4300
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square        33.0670
+DF                      1
+Pr > Chi-Square    <.0001
+P Value            <.0001
+
+  Wilcoxon Two-Sample Test   
+
+Statistic               Value
+------------------  ---------
+S                   1702.0000
+Expected Under H0   1080.0000
+Std Dev Under H0     108.1665
+Z                      5.7504
+Two-Sided Pr > |Z|     <.0001
+P Value                <.0001
+
+Kolmogorov-Smirnov Test
+
+Statistic     Value
+---------  --------
+KS         0.281917
+D          0.635256
+D+         0.000000
+D-         0.635256
+KSa          2.6596
+Pr > KS      <.0001
+
+One-Sided Kolmogorov-Smirnov Tests
+
+Statistic     Value    Pr > D
+---------  --------  --------
+D+         0.000000    1.0000
+D-         0.635256    <.0001
+

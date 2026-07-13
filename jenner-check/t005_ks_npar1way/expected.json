@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T03:56:07.573029+00:00",
+  "_captured_run_id": "r_aa0066fe030a4728b50cf2456b2dcdde",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Using Python statsmodels.api.Logit version 0.14.6",
+    "NOTE: Output dataset work.scored written with 89 observations.",
+    "NOTE: PROC NPAR1WAY data=work.scored"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

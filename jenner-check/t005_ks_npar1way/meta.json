@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ks_npar1way",
+  "source_file": "Credit_Risk_Model .sas",
+  "source_blob_sha": "a5828776e3e6db8a84962efe978a4fb1eb0999c3",
+  "source_commit": "dd683acc035f1e1187cd4d234ca967a5a6cd343a",
+  "notes": "KS separation statistic: PROC NPAR1WAY EDF on the PD model's predicted probabilities by default_flag (the KS metric the README headlines). PD probabilities produced with PROC LOGISTIC OUTPUT OUT= P=; mock loan_data substitutes the missing CSV."
+}

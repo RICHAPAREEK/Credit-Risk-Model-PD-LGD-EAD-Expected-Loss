@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T03:56:07.573029+00:00",
+  "_captured_run_id": "r_60c81172b4244f6488a3b190ccf5b16c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.lgd_data (89 rows, 17 columns).",
+    "NOTE: Wrote work.el_data (89 rows, 19 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
