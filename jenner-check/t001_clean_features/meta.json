@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_clean_features",
+  "source_file": "Credit_Risk_Model .sas",
+  "source_blob_sha": "a5828776e3e6db8a84962efe978a4fb1eb0999c3",
+  "source_commit": "dd683acc035f1e1187cd4d234ca967a5a6cd343a",
+  "notes": "Data cleaning (median-income imputation via `if _n_=1 then set`, logical/outlier/categorical filters) plus feature engineering (EMI, debt_to_income, credit-score risk_band). External `bank` libname + PROC IMPORT replaced with an inline mock loan_data (README column dictionary); cleaning/FE logic unchanged."
+}

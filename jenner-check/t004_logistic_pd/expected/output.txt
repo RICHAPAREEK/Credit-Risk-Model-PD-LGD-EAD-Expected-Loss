@@ -1,0 +1,77 @@
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       work.feature_data
+Number of Obs Read   89
+Sample Size          89
+Sampling Weight      1.0000
+                                     Logistic Regression — PD Model (Training Set)                                      
+
+                                     
+---------------------------  --------
+Number of Observations Read        63
+Number of Observations Used        63
+
+              Response Profile              
+  Probability modeled is DEFAULT_FLAG='1'   
+
+Ordered Value  DEFAULT_FLAG  Total Frequency
+-------------  ------------  ---------------
+            1  0                          43
+            2  1                          20
+
+             Class Level Information             
+
+Class              Levels  Values                
+---------------  --------  ----------------------
+EMPLOYMENT_TYPE         2  Salaried Self-employed
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: DEFAULT_FLAG
+
+Criterion     Value
+---------  --------
+AIC          51.046
+-2 Log L     37.046
+SC           66.048
+
+              Analysis of Maximum Likelihood Estimates               
+
+Parameter       Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  --------  --------------  ---------------  ----------
+Intercept         6.6868          3.8557           3.0077      0.0829
+AGE              -0.0500          0.0374           1.7871      0.1813
+INCOME            0.0000          0.0000           0.2269      0.6338
+LOAN_AMOUNT       0.0000          0.0000           0.7645      0.3819
+CREDIT_SCORE     -0.0193          0.0063           9.3774      0.0022
+PAST_DEFAULTS     0.9818          0.3331           8.6878      0.0032
+DEBT_TO_INCOME   10.5766          4.5253           5.4626      0.0194
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+   13.1834         8      0.1057
+
+                        Odds Ratio Estimates                        
+
+Effect          Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------  --------------  -----------------  -----------------
+AGE                      0.951              0.884              1.024
+INCOME                   1.000              1.000              1.000
+LOAN_AMOUNT              1.000              1.000              1.000
+CREDIT_SCORE             0.981              0.969              0.993
+PAST_DEFAULTS            2.669              1.390              5.128
+DEBT_TO_INCOME       39205.320              5.514      278773127.483
+
+                                Classification Table
+
+ Prob    Prob              Correct                Incorrect                  Percentages
+Event   Level     Event   Non-Event    Event    Non-Event    Correct  Sensitivity  Specificity  False POS  False NEG
+-----   -----     -----   ---------    -----    ---------    -------  -----------  -----------  ---------  ---------
+0.317   0.500        15          41        2            5       88.9         75.0         95.3       11.8       10.9
+

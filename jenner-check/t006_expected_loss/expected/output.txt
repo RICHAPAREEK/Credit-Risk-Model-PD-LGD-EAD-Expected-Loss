@@ -1,0 +1,73 @@
+---------------------------  --------
+Number of Observations Read        89
+Number of Observations Used        89
+
+              Response Profile              
+  Probability modeled is default_flag='1'   
+
+Ordered Value  default_flag  Total Frequency
+-------------  ------------  ---------------
+            1  0                          65
+            2  1                          24
+
+             Class Level Information             
+
+Class              Levels  Values                
+---------------  --------  ----------------------
+employment_type         2  Salaried Self-employed
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+The LOGISTIC Procedure
+Response Variable: default_flag
+
+Criterion     Value
+---------  --------
+AIC          76.143
+-2 Log L     62.143
+SC           93.564
+
+              Analysis of Maximum Likelihood Estimates               
+
+Parameter       Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  --------  --------------  ---------------  ----------
+Intercept         3.1415          2.8053           1.2540      0.2628
+age              -0.0259          0.0293           0.7808      0.3769
+income            0.0000          0.0000           1.0852      0.2975
+loan_amount       0.0000          0.0000           0.8025      0.3703
+credit_score     -0.0135          0.0039          11.8822      0.0006
+past_defaults     0.6778          0.2226           9.2741      0.0023
+debt_to_income    6.7637          2.8237           5.7378      0.0166
+
+                        Odds Ratio Estimates                        
+
+Effect          Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------  --------------  -----------------  -----------------
+age                      0.974              0.920              1.032
+income                   1.000              1.000              1.000
+loan_amount              1.000              1.000              1.000
+credit_score             0.987              0.979              0.994
+past_defaults            1.970              1.273              3.047
+debt_to_income         865.831              3.419         219246.448
+
+                                      Expected Loss Summary (EL = PD x LGD x EAD)                                       
+
+                                                  The MEANS Procedure
+
+ Variable       Label                               Mean                  Sum           Minimum            Maximum
+ -----------------------------------------------------------------------------------------------------------------
+ prob_default   Predicted Probability          0.2696628           23.9999920         0.0042830          0.9539090
+ lgd                                           0.3730337           33.2000000         0.3000000          0.8000000
+ ead                                      294095.5056180     26174500.0000000     97500.0000000     568000.0000000
+ expected_loss                             42122.3023483      3748884.9090000       239.7681000     341579.9860000
+ -----------------------------------------------------------------------------------------------------------------
+
+                                      Expected Loss Summary (EL = PD x LGD x EAD)                                       
+
+final_risk  customers  avg_pd  avg_lgd   avg_ead    total_el
+----------  ---------  ------  -------  --------  ----------
+      High         19  77.12%   45.79%  $372,026  $2,680,189
+       Low         51   5.85%   33.43%  $259,873    $308,537
+    Medium         19  33.50%   39.21%  $308,026    $760,159
